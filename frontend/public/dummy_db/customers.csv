@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip_code,registration_date,last_login
+1,John,Doe,john.doe@email.com,555-0101,"123 Main St",New York,NY,10001,2023-01-15,2024-01-10
+2,Jane,Smith,jane.smith@email.com,555-0102,"456 Oak Ave",Los Angeles,CA,90001,2023-02-20,2024-01-09
+3,Bob,Johnson,bob.j@email.com,555-0103,"789 Pine Rd",Chicago,IL,60601,2023-03-10,2024-01-08
+4,Alice,Williams,alice.w@email.com,555-0104,"321 Elm St",Houston,TX,77001,2023-04-05,2024-01-07
+5,Charlie,Brown,charlie.b@email.com,555-0105,"654 Maple Dr",Phoenix,AZ,85001,2023-05-12,2024-01-06
+6,Diana,Prince,diana.p@email.com,555-0106,"987 Cedar Ln",Philadelphia,PA,19101,2023-06-18,2024-01-05
+7,Edward,Norton,ed.norton@email.com,555-0107,"147 Birch Blvd",San Antonio,TX,78201,2023-07-22,2024-01-04
+8,Fiona,Apple,fiona.apple@email.com,555-0108,"258 Spruce Way",San Diego,CA,92101,2023-08-30,2024-01-03
+9,George,Lucas,george.lucas@email.com,555-0109,"369 Fir Ct",Dallas,TX,75201,2023-09-14,2024-01-02
+10,Hannah,Montana,hannah.m@email.com,555-0110,"741 Redwood Pl",San Jose,CA,95101,2023-10-01,2024-01-01
+11,Ian,McKellen,ian.mckellen@email.com,555-0111,"852 Willow Dr",Austin,TX,73301,2023-11-11,2023-12-31
+12,Julia,Roberts,julia.r@email.com,555-0112,"963 Poplar Ave",Jacksonville,FL,32201,2023-12-25,2023-12-30
+13,Kevin,Costner,kevin.c@email.com,555-0113,"159 Aspen St",Fort Worth,TX,76101,2024-01-05,2023-12-29
+14,Laura,Dern,laura.dern@email.com,555-0114,"357 Beech Rd",Columbus,OH,43201,2024-01-10,2023-12-28
+15,Michael,Jordan,michael.j@email.com,555-0115,"486 Dogwood Ln",Charlotte,NC,28201,2024-01-15,2023-12-27

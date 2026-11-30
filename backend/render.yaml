@@ -1,0 +1,19 @@
+# Render.com Deployment Configuration
+# Save as render.yaml in backend/ and connect repo to Render
+
+services:
+  - type: web
+    name: ai-datacleaning-backend
+    runtime: python
+    region: oregon  # or frankfurt, singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: OPENROUTER_API_KEY
+        sync: false  # Set manually in Render dashboard
+      - key: OPENROUTER_MODEL
+        value: nvidia/nemotron-3-ultra-550b-a55b:free

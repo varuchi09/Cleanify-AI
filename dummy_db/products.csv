@@ -1,0 +1,16 @@
+product_id,product_name,category,price,stock_quantity,description,manufacturer,weight_kg,dimensions_cm,created_at,updated_at
+1001,"Wireless Headphones","Electronics",79.99,150,"Noise-cancelling over-ear headphones","AudioTech",0.3,"20x18x8",2023-01-10,2024-01-05
+1002,"Running Shoes","Footwear",129.99,85,"Lightweight breathable running shoes","FitGear",0.8,"30x12x10",2023-02-15,2024-01-04
+1003,"Coffee Maker","Appliances",89.99,60,"Programmable 12-cup coffee maker","BrewMaster",3.2,"35x25x40",2023-03-20,2024-01-03
+1004,"Yoga Mat","Fitness",24.99,200,"Non-slip exercise yoga mat","ZenFit",1.2,"183x61x0.6",2023-04-25,2024-01-02
+1005,"Laptop Stand","Accessories",39.99,120,"Adjustable aluminum laptop stand","DeskPro",1.5,"25x22x15",2023-05-30,2024-01-01
+1006,"Water Bottle","Accessories",19.99,300,"Insulated stainless steel water bottle","HydroFlask",0.4,"25x8x8",2023-06-12,2023-12-31
+1007,"Mechanical Keyboard","Electronics",149.99,45,"RGB backlit mechanical keyboard","KeyMaster",1.1,"44x14x4",2023-07-18,2023-12-30
+1008,"Monitor 27 inch","Electronics",299.99,30,"4K UHD IPS monitor","ViewSonic",5.8,"61x36x20",2023-08-22,2023-12-29
+1009,"Desk Lamp","Furniture",45.99,90,"LED adjustable desk lamp","LightUp",0.9,"15x15x45",2023-09-05,2023-12-28
+1010,"Backpack","Accessories",59.99,110,"Water-resistant laptop backpack","TravelMate",0.7,"45x30x15",2023-10-10,2023-12-27
+1011,"Bluetooth Speaker","Electronics",69.99,75,"Portable waterproof Bluetooth speaker","SoundWave",0.6,"18x8x8",2023-11-15,2023-12-26
+1012,"Standing Desk","Furniture",499.99,15,"Electric height-adjustable standing desk","ErgoDesk",35.0,"120x60x75-120",2023-12-01,2023-12-25
+1013,"Webcam 1080p","Electronics",79.99,80,"Full HD webcam with microphone","CamPro",0.2,"10x5x5",2023-12-20,2023-12-24
+1014,"Mouse Pad XL","Accessories",14.99,250,"Extended gaming mouse pad","GameGear",0.3,"90x40x0.3",2024-01-01,2023-12-23
+1015,"USB-C Hub","Electronics",49.99,100,"7-in-1 USB-C multiport adapter","ConnectPro",0.15,"12x4x1",2024-01-05,2023-12-22
